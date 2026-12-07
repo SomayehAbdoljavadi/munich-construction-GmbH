@@ -63,6 +63,7 @@ function ImprintPage() {
             <p>Mehdi Mardi · Heiterwanger Straße 30 · 81373 München</p>
           </Section>
 
+          {/* Temporarily hidden; restore this section when MUCLIVA details should be displayed again.
           <Section title={t("imprint.brand")}>
             <p>{t("imprint.brand.body")}</p>
             <p className="pt-2 font-medium">MUCLIVA Immobilien</p>
@@ -70,8 +71,7 @@ function ImprintPage() {
             <p>E-Mail: <a href="mailto:info@mucliva.de" className="text-gold hover:underline">info@mucliva.de</a></p>
             <p>{t("imprint.brand.operator")}: Munich Construction GmbH</p>
           </Section>
-
-
+          */}
 
           <Section title={t("imprint.disclaimer")}>
             <p className="text-muted-foreground leading-relaxed">{t("imprint.disclaimer.body")}</p>
